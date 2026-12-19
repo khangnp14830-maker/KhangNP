@@ -1,0 +1,212 @@
+{
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Lavender Cottage",
+      "image": "images/lavender-cottage.jpg",
+      "category": "private",
+      "label": "Popular",
+      "price": "450000",
+      "featured": true,
+      "description": "A charming purple brick cottage wrapped in blooming bougainvillea. Queen bed, private bathroom with hot shower, wooden shutters and a small front garden with a tea set. Perfect for couples.",
+      "images": [
+        "images/lavender-cottage.jpg",
+        "images/mountain-view-bedroom.jpg",
+        "images/hillside-retreat.jpg"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Pine Cabin",
+      "image": "images/pine-cabin.jpg",
+      "category": "private",
+      "label": "",
+      "price": "380000",
+      "featured": false,
+      "description": "A warm timber-and-brick cabin on a wide green lawn beside a tall pine tree. Double bed, a cozy living corner, a front veranda and fast Wi-Fi, just a short walk from the main house.",
+      "images": [
+        "images/pine-cabin.jpg",
+        "images/mountain-view-bedroom.jpg",
+        "images/lavender-cottage.jpg"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Forest Chalet",
+      "image": "images/forest-chalet.jpg",
+      "category": "family",
+      "label": "New",
+      "price": "750000",
+      "featured": false,
+      "description": "A spacious wooden chalet at the edge of the pine forest with a stone chimney, two bedrooms, a living area and a kitchenette. Sleeps up to 6 guests, ideal for families and small groups.",
+      "images": [
+        "images/forest-chalet.jpg",
+        "images/mountain-view-bedroom.jpg",
+        "images/pine-cabin.jpg"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "A-Frame Cabin",
+      "image": "images/a-frame-cabin.jpg",
+      "category": "private",
+      "label": "",
+      "price": "520000",
+      "featured": false,
+      "description": "A modern A-frame cabin with a glass front that glows at dusk. Double bed under the sloping roof, air conditioning, a mini bar and a front deck made for stargazing.",
+      "images": [
+        "images/a-frame-cabin.jpg",
+        "images/mountain-view-bedroom.jpg",
+        "images/forest-chalet.jpg"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "id": 0,
+      "dishId": 0,
+      "rating": 5,
+      "comment": "Beautiful garden and the best breakfast in Da Lat!",
+      "author": "Minh Anh",
+      "date": "2026-03-12T08:30:00Z"
+    },
+    {
+      "id": 1,
+      "dishId": 0,
+      "rating": 4,
+      "comment": "Very clean room, the host was super friendly.",
+      "author": "Tom Baker",
+      "date": "2026-04-02T10:15:00Z"
+    },
+    {
+      "id": 2,
+      "dishId": 0,
+      "rating": 5,
+      "comment": "Woke up to the sound of birds. Would stay again.",
+      "author": "Thu Ha",
+      "date": "2026-05-21T07:45:00Z"
+    },
+    {
+      "id": 3,
+      "dishId": 1,
+      "rating": 4,
+      "comment": "Quiet and cozy, perfect for a weekend escape.",
+      "author": "Quoc Bao",
+      "date": "2026-02-18T19:20:00Z"
+    },
+    {
+      "id": 4,
+      "dishId": 1,
+      "rating": 5,
+      "comment": "Loved the view of the pine trees from the window.",
+      "author": "Emily Carter",
+      "date": "2026-06-09T09:05:00Z"
+    },
+    {
+      "id": 5,
+      "dishId": 1,
+      "rating": 4,
+      "comment": "Comfortable bed and fast Wi-Fi for remote work.",
+      "author": "Hoang Nam",
+      "date": "2026-07-14T16:40:00Z"
+    },
+    {
+      "id": 6,
+      "dishId": 2,
+      "rating": 5,
+      "comment": "Great for our family of five, the kids loved the lawn and the forest walks.",
+      "author": "Lan Phuong",
+      "date": "2026-08-03T11:10:00Z"
+    },
+    {
+      "id": 7,
+      "dishId": 2,
+      "rating": 4,
+      "comment": "Spacious chalet with a fully equipped kitchenette.",
+      "author": "David Kim",
+      "date": "2026-09-27T13:25:00Z"
+    },
+    {
+      "id": 8,
+      "dishId": 2,
+      "rating": 5,
+      "comment": "Staff helped us arrange a Da Lat city tour. Highly recommended!",
+      "author": "Bich Ngoc",
+      "date": "2026-10-30T18:00:00Z"
+    },
+    {
+      "id": 9,
+      "dishId": 3,
+      "rating": 4,
+      "comment": "Small but charming, the glowing windows at night are magical.",
+      "author": "Khanh Linh",
+      "date": "2026-01-25T21:30:00Z"
+    },
+    {
+      "id": 10,
+      "dishId": 3,
+      "rating": 5,
+      "comment": "Perfect for a romantic trip. Hot tea every evening!",
+      "author": "Marco Rossi",
+      "date": "2026-05-05T08:50:00Z"
+    },
+    {
+      "id": 11,
+      "dishId": 3,
+      "rating": 4,
+      "comment": "Peaceful and clean, a little cold at night so bring a jacket.",
+      "author": "Tuan Kiet",
+      "date": "2026-11-11T20:15:00Z"
+    }
+  ],
+  "promotions": [
+    {
+      "id": 0,
+      "name": "Weekend Getaway Deal",
+      "image": "images/hillside-retreat.jpg",
+      "label": "New",
+      "price": "999000",
+      "featured": true,
+      "description": "Book any two nights from Friday to Sunday and enjoy free homemade breakfast, a bonfire evening in the garden and late check-out until 2 PM. All for just 999,000 VND per room."
+    }
+  ],
+  "leaders": [
+    {
+      "id": 0,
+      "name": "Lan Nguyen",
+      "image": "images/host-lan.png",
+      "designation": "Founder and Head Host",
+      "abbr": "HOST",
+      "featured": true,
+      "description": "Lan grew up in this house and restored it into a homestay in 2019. She welcomes every guest personally and cooks the famous breakfast."
+    },
+    {
+      "id": 1,
+      "name": "Minh Tran",
+      "image": "images/host-minh.png",
+      "designation": "Guest Experience Manager",
+      "abbr": "GEM",
+      "featured": false,
+      "description": "Minh plans local tours, coffee-farm visits and bonfire nights so that every stay becomes a story."
+    },
+    {
+      "id": 2,
+      "name": "Hanh Le",
+      "image": "images/host-hanh.png",
+      "designation": "Head of Housekeeping",
+      "abbr": "HK",
+      "featured": false,
+      "description": "Hanh keeps every room spotless and cozy, with fresh flowers from our garden in each room."
+    },
+    {
+      "id": 3,
+      "name": "Duc Pham",
+      "image": "images/host-duc.png",
+      "designation": "Garden and Maintenance",
+      "abbr": "GM",
+      "featured": false,
+      "description": "Duc looks after the garden, the bonfire area and everything that keeps the homestay running smoothly."
+    }
+  ],
+  "feedback": []
+}
