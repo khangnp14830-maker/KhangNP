@@ -173,8 +173,8 @@
   "leaders": [
     {
       "id": 0,
-      "name": "Lan Nguyen",
-      "image": "images/host-lan.png",
+      "name": "Khang",
+      "image": "images/host-khang.png",
       "designation": "Founder and Head Host",
       "abbr": "HOST",
       "featured": true,
@@ -182,31 +182,10 @@
     },
     {
       "id": 1,
-      "name": "Minh Tran",
-      "image": "images/host-minh.png",
+      "name": "Bao",
+      "image": "images/host-bao.png",
       "designation": "Guest Experience Manager",
       "abbr": "GEM",
       "featured": false,
       "description": "Minh plans local tours, coffee-farm visits and bonfire nights so that every stay becomes a story."
-    },
-    {
-      "id": 2,
-      "name": "Hanh Le",
-      "image": "images/host-hanh.png",
-      "designation": "Head of Housekeeping",
-      "abbr": "HK",
-      "featured": false,
-      "description": "Hanh keeps every room spotless and cozy, with fresh flowers from our garden in each room."
-    },
-    {
-      "id": 3,
-      "name": "Duc Pham",
-      "image": "images/host-duc.png",
-      "designation": "Garden and Maintenance",
-      "abbr": "GM",
-      "featured": false,
-      "description": "Duc looks after the garden, the bonfire area and everything that keeps the homestay running smoothly."
     }
-  ],
-  "feedback": []
-}
