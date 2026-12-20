@@ -174,7 +174,7 @@
     {
       "id": 0,
       "name": "Khang",
-      "image": "images/host-khang.png",
+      "image": "images/host-khang.jpg",
       "designation": "Founder and Head Host",
       "abbr": "HOST",
       "featured": true,
@@ -183,7 +183,7 @@
     {
       "id": 1,
       "name": "Bao",
-      "image": "images/host-bao.png",
+      "image": "images/host-bao.jpg",
       "designation": "Guest Experience Manager",
       "abbr": "GEM",
       "featured": false,
