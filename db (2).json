@@ -184,9 +184,11 @@
       "id": 1,
       "name": "Bao",
       "image": "images/host-bao.jpg",
-      "designation": "Guest Experience Manager",
+      "designation": "Co-Founder",
       "abbr": "GEM",
       "featured": false,
       "description": "Minh plans local tours, coffee-farm visits and bonfire nights so that every stay becomes a story."
     }
-  ]
+  ],
+  "feedback": []
+}
