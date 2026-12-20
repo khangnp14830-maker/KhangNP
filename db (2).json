@@ -175,19 +175,19 @@
       "id": 0,
       "name": "Khang",
       "image": "images/host-khang.jpg",
-      "designation": "Founder and Head Host",
+      "designation": "Co-founder and Head Host",
       "abbr": "HOST",
       "featured": true,
-      "description": "Lan grew up in this house and restored it into a homestay in 2019. She welcomes every guest personally and cooks the famous breakfast."
+      "description": "Khang welcomes every guest, looks after the bookings and makes sure each stay at Cozy Corner feels warm and effortless."
     },
     {
       "id": 1,
       "name": "Bao",
       "image": "images/host-bao.jpg",
-      "designation": "Co-Founder",
+      "designation": "Co-founder and Guest Experience",
       "abbr": "GEM",
       "featured": false,
-      "description": "Minh plans local tours, coffee-farm visits and bonfire nights so that every stay becomes a story."
+      "description": "Bao plans local tours, coffee-farm visits and bonfire nights so that every stay becomes a story worth telling."
     }
   ],
   "feedback": []
